@@ -1,27 +1,48 @@
-# Hi, I’m Taha 👋
+# Hi, I'm Muhammad Taha Yousaf 👋
 
-I’m Muhammad Taha Yousaf, a software engineering student at **Air University in Islamabad, Pakistan**. I practice object-oriented programming (OOP) in C++ and use Assembly to explore how programs work at the processor level.
+BS Software Engineering student at Air University, Islamabad, Pakistan.
 
-**Languages** · `C++` `x86 Assembly`  
-**Tools** · `Git` `VS Code` `Figma`
+I'm interested in software development, artificial intelligence
+and problem-solving. I use this profile to document my projects
+and progress as a software engineer.
 
-## Semester projects
+## Technologies & Tools
 
-### Tetris
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-525252?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-A falling-block puzzle game where players rotate and place pieces to complete rows. Each completed row disappears, making room for the next piece.
+## Featured Projects
 
-### TwinRoute Metro City
+### [Tetris — C++ & SFML](https://github.com/MTahaCDX/tetris-cpp-sfml)
 
-I reviewed the requirements for a public transit planner covering Islamabad and Rawalpindi. One question I flagged was how the app should rank two routes when both take the same amount of time.
+A graphical game featuring two difficulty modes, animated
+effects, piece holding and persistent high scores.
+
+### TwinRoute — Metro City
+
+A public transportation and route planning project focused
+on Islamabad and Rawalpindi.
 
 ### Rock Paper Scissors
 
-Our team built a Windows game in 32-bit x86 Assembly using MASM and the Win32 API. Players can challenge the computer or a friend on the same PC. The game animates each hand gesture and keeps score across rounds.
+A graphical desktop game developed using x86 Assembly,
+MASM and the Win32 API.
 
-## What I’m learning
+## Currently Learning
 
-- **Data structures and algorithms** — tracing how Dijkstra’s algorithm finds the shortest path through a graph.
-- **Web development** — designing interfaces in Figma and learning how a web application stores data in PostgreSQL.
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Full-Stack Web Development
+- Database Management Systems
 
-[Browse my repositories](https://github.com/MTaha-CDX?tab=repositories)
+## Education
+
+**Air University, Islamabad**  
+Bachelor of Science in Software Engineering
+
+---
+
+[Explore my repositories](https://github.com/MTahaCDX?tab=repositories)
